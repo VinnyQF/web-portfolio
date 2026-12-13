@@ -1,52 +1,52 @@
 {
-  "updatedAt": "2026-11-23T12:38:36.077Z",
+  "updatedAt": "2026-12-12T18:11:13.424Z",
   "repositories": {
     "Seafoam-Labs/Shelly-ALPM": {
       "languageBytes": {
-        "Zig": 13436274,
+        "Zig": 14208641,
         "C": 221359,
-        "Shell": 207770,
-        "Python": 165302,
-        "CSS": 40552,
+        "Shell": 216030,
+        "Python": 165360,
+        "CSS": 42963,
         "Meson": 18922
       },
-      "stars": 1293
+      "stars": 1321
     },
     "Seafoam-Labs/Pearl": {
       "languageBytes": {
-        "Zig": 6877574,
-        "Python": 2029861,
-        "CSS": 450609,
-        "C": 377163,
+        "Zig": 8672099,
+        "Python": 2167234,
+        "C": 377547,
+        "CSS": 321005,
         "HTML": 116660,
-        "Shell": 72175,
-        "Emacs Lisp": 60812,
+        "Shell": 84520,
+        "Emacs Lisp": 39056,
         "JavaScript": 13399,
-        "Lua": 6065,
         "C++": 3861,
+        "Lua": 3368,
         "Rust": 2168
       },
-      "stars": 16
+      "stars": 27
     },
     "Seafoam-Labs/Aqueous": {
       "languageBytes": {
-        "Zig": 3342979,
-        "Python": 1283553,
-        "C": 1076984,
-        "Shell": 639547,
-        "Nix": 30080,
-        "GLSL": 17452,
+        "Zig": 3601507,
+        "Python": 1349922,
+        "C": 1150980,
+        "Shell": 680969,
+        "Nix": 31186,
+        "GLSL": 18128,
         "QML": 17114,
         "JavaScript": 1984,
         "C++": 1690
       },
-      "stars": 63
+      "stars": 82
     },
     "VinnyQF/minicurso-latex": {
       "languageBytes": {
         "TeX": 55338
       },
-      "stars": 0
+      "stars": 1
     },
     "VinnyQF/web-portfolio": {
       "languageBytes": {
