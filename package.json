@@ -24,9 +24,9 @@
   },
   "homepage": "https://github.com/VinnyQF/web-portifolio#readme",
   "dependencies": {
-    "astro": "^7.3.2"
+    "astro": "^7.5.5"
   },
-  "engines":{
+  "engines": {
     "node": "24.x"
   }
 }
