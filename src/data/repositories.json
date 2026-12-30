@@ -28,6 +28,14 @@
       },
       "stars": 27
     },
+    "Seafoam-Labs/onda": {
+      "languageBytes": {
+        "Zig": 813303,
+        "Shell": 5296,
+        "C": 167
+      },
+      "stars": 2
+    },
     "Seafoam-Labs/Aqueous": {
       "languageBytes": {
         "Zig": 3601507,
